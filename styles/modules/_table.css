@@ -1,0 +1,40 @@
+table {
+    width: 100%;
+}
+table thead {
+    background:#252525;
+}
+table thead tr td {
+    padding: 16px;
+    text-align: center;
+    color: #888888;
+    font-size: 18px;
+}
+table tbody td {
+    font-size: 16px;
+    position: relative;
+    padding: 11px 5px;
+    text-align: center;
+    border-bottom: 1px solid #4E4E4E;
+} 
+.table-tr {
+    @apply w-full text-left border-t py-2 sm:py-0 text-[15px]
+}
+.table-header {
+    @apply w-3/12 border-r font-noto font-[400] text-black 
+}
+.table-body {
+    @apply w-9/12 font-noto font-[300] pl-[18px]
+}
+.artworkReview-left-td {
+    @apply w-5/12 py-[0.4rem] sm:py-3 text-[15px] sm:text-base border-r border-[#dbdbdb] font-noto font-normal text-left border-l-0
+}
+.artworkReview-right-td {
+    @apply text-[#666] py-[0.4rem] sm:py-3 pl-5 font-noto font-light text-left border-r-0
+}
+.editProfile-td-p {
+    @apply w-full focus:outline-none font-[400] text-[#5A5A5A] text-[18px]
+}
+.licenseForm-td {
+    @apply w-full text-left font-[400] tracking-[-1px] text-[15px] text-black 
+}

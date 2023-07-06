@@ -1,0 +1,4 @@
+
+.competition-loading {
+    @apply absolute top-0 w-full h-full bg-white bg-opacity-80 animate-pulse z-50
+}
